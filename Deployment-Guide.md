@@ -1,4 +1,4 @@
-Our website is deployed at: [coolermathgames.ml](coolermathgames.ml)
+Our website is deployed at: [https://coolermathgames.ml](https://coolermathgames.ml)
 
 How to update the website:
 
