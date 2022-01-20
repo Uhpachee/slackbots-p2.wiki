@@ -43,6 +43,7 @@ x > 3 && x > 7 → false
 **Truth Tables**
 Or vs and truth tables
 You are basically creating a column/table and giving a possible combination for each piece in the table. You are essentially testing out the combinations for each combinations
+!http://ntci.on.ca/compsci/java/ch3/106.JPG(Truth Table)!
 
 **De Morgan's Law**
 If not (a and b) → We know that it is either not a OR not b
