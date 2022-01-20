@@ -5,7 +5,7 @@ Code:
 ```
 int a = 5;
 int b = 2;
-a / b = 3
+a / b = 2
 ```
 Vs
 ```
