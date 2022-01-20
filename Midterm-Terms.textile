@@ -2,20 +2,26 @@
 If two ints divide each other, result will be rounded to int
 If double is involved in division, result will be double
 Code:
+```
 int a = 5;
 int b = 2;
 a / b = 3
+```
 Vs
+```
 double a = 5;
 double b = 2;
 a / b = 2.5
+```
 
 **Casting, specifically for Truncating or Rounding**
 If a double is changed to an integer it takes away the decimal places
 Code:
+```
 double e = 15.3;
 int value = (int)e;
 System.out.println(value); → 15
+```
 
 **Wrapper Classes, why wrap int, double**
 Class for data types so you can use methods on them (eg. Integer, Double)
@@ -24,21 +30,27 @@ Class for data types so you can use methods on them (eg. Integer, Double)
 Putting strings together
 Can add ints into strings 
 Code
+```
 int choice = 1;
 String selection = “You have selected choice “ + choice;
 System.out.println(selection); → “You have selected choice 1”
+```
 
 **Math class, specifically Random usage**
 Can import math class and use very useful functions
 Can import random to generate random numbers 
+```
 Import java.util.Random
 Random rand = new Random()
+```
 
 **Compound Boolean Expression**
 Logic operators ||, &&, output should be true or false
+```
 int x = 5
 x > 3 || x > 7 → true 
 x > 3 && x > 7 → false
+```
 
 **Truth Tables**
 Or vs and truth tables
@@ -51,14 +63,18 @@ If not (a or b) → We know that is either not a AND b
 
 **Comparing Numbers**
 Using >, <, >=, <=, ==, != : if expression is true or false
+```
 int a = 5
 a > 5 is false
 a != 5 is false
 a == 5 is true
+```
 
 **Comparing Strings**
 .equals() method
+```
 “yes”.equals(“yes”);
+```
 
 **Comparing Objects**
 To compare objects, you need to use == or != which compares two objects
@@ -96,22 +112,26 @@ No return because it’s purpose is to construct the instance of the object
 Literally any java class we’ve ever written
 Accessor methods, relationship to getter
 Not hard lol
+```
 public class lol {
 		private int number;
 		public int getNumber() {
 			return this.number;
 		}
 }
+```
 
 **Mutator methods, relationship to setter, describe void return type**
 Mutator methods reset the value of a private variable and gives other classes the ability to modify the value stored in that variable without having direct access.
 "Link":https://github.com/shekark642/slackbots-p2/blob/5d6bd816eb2bf782bbcf4cc05e37cb2a230d8fb3/src/main/java/com/nighthawk/csa/kianfrqs/FRQ4.java#L9
+```
 public class lol {
 		private int number;
 		public void setNumber(int num) {
 			this.number = num;
 		}
 }
+```
 
 **Static variables, Class variables**
 Static variables belong to a class and not an instance. They refer to the common property of objects and it only gets a value once and continues with that value throughout. Static variables are the same thing as class variables yummy
@@ -123,7 +143,9 @@ This is a method that belongs to a class rather than an instance as well – The
 
 **this Keyword**
 In constructor, input of the constructor is same as instance variables and need to use this keyword
+```
 this.variable = variable
+```
 main method, tester methods
 "Link":https://github.com/shekark642/slackbots-p2/blob/5d6bd816eb2bf782bbcf4cc05e37cb2a230d8fb3/src/main/java/com/nighthawk/csa/kianfrqs/Data.java#L19
 
@@ -143,7 +165,6 @@ When we have two different constructors that take different input
 		Class Sumation with:
 			Method addNumbers that takes input int1, int2 and returns usm
 			Method addNumbers that takes input int1, int2, int3 and returns sum
-}
 
 **Overriding a method, same signature of a method**
 Overriding is a feature that allows a subclass or child class to provide a specific implementation of a method that is already provided by one of its superclasses or parent classes.
