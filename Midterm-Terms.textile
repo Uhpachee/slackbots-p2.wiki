@@ -177,4 +177,4 @@ Web API
  CREATE, READ, UPDATE and DELETE
 This is related to the database because CRUD is a way to create a basic, consistent storage 
 CRUD can be used for creating forms or an interface view to collect the data and transport it into the database
-POJO
+"POJO":https://github.com/shekark642/slackbots-p2/blob/master/src/main/java/com/nighthawk/csa/data/SQL/Games.java
