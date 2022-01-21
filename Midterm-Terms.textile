@@ -25,6 +25,8 @@ System.out.println(value); → 15
 
 **Wrapper Classes, why wrap int, double**
 Class for data types so you can use methods on them (eg. Integer, Double)
+- has methods
+- treat it like an object
  
 **Concatenation, rules on mixed type Concatenation**
 Putting strings together
