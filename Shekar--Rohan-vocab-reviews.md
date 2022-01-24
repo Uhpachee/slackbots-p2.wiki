@@ -217,7 +217,7 @@ https://github.com/jli615/lebroncs/blob/79a260d418e43bad63996e92be8d2528ccee1469
 
 
 **Object superclass methods: toString(), compare(), clone()**
-These things are at the top of the list and are most important. These super class methods are at the top of the chain and control basically everything. 
+These things are at the top of the list and are most important. tostring makes the object into a string, compare creates a positive or negative value based on two objects, clone makes a new object 
 "Link":https://github.com/shekark642/slackbots-p2/blob/5d6bd816eb2bf782bbcf4cc05e37cb2a230d8fb3/src/main/java/com/nighthawk/csa/kianfrqs/Data.java#L65
 
 **Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();**
