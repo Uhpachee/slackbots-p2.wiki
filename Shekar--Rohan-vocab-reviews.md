@@ -1,26 +1,26 @@
 **Casting, specifically for Division**
-If two ints divide each other, result will be rounded to int
-If double is involved in division, result will be double
+If you set an integer variable equal to the division of  two integers with a remainder, the integer value of the answer will only remain
+Should be cast as a double
 Code:
 ```
-int a = 5;
-int b = 2;
-a / b = 2
-```
-Vs
-```
-double a = 5;
-double b = 2;
-a / b = 2.5
+ int x =5;
+int y =4;
+int z=x/y;(int z is equal to 1)
+int z=(double) x/y; (int z is equal to 1.25)
+
 ```
 
 **Casting, specifically for Truncating or Rounding**
-If a double is changed to an integer it takes away the decimal places
+Casting a double variable as an integer removes the decimal values from the current value, and leaves an integer
+(NOTE): This is not the same as rounding, as the double value simply is condensed to its integer value
+
 Code:
 ```
-double e = 15.3;
-int value = (int)e;
-System.out.println(value); → 15
+for example double x=5.75;
+rounding to the nearest integer would mean x=6;
+int y = (int) x;
+casting to an integer means that x=5
+
 ```
 
 **Wrapper Classes, why wrap int, double**
@@ -86,14 +86,30 @@ false != true → true
 6 == “6” → false
 
 **for loop, enhanced for loop**
-For condition, will run a certain thing until the condition is false
-Enhanced for loop (iterating through array) : for (int i : array) {}
-Link FRQ 6 (localhost because of github)
+for loop is used to repeat an action for a known amount of times and keep track of the index each iteration of the loop
+
+https://replit.com/@Cheesybob127/FRQ-4-Rohan#Hackathonone.java 
+In this instance, a for loop should be applied since we require the index of the loop to pick out individual characters in the String to compare to the previous character
+The enhanced for loop is simply an easier way of iterating through elements of a collection
+used when the index is irrelevant
+ex: 
+for (int x : Array) {
+    Action
+}
 
 **while loop versus do while loop**
-While loop checks condition as soon as it starts loop
-Do while loop does it one time then checks condition
-"Link":https://github.com/shekark642/slackbots-p2/blob/5d6bd816eb2bf782bbcf4cc05e37cb2a230d8fb3/src/main/java/com/nighthawk/csa/kianfrqs/FRQ4.java#L58
+while loops are used to repeat a certain action when a condition is met until the condition, is not met
+https://github.com/jli615/lebroncs/blob/79a260d418e43bad63996e92be8d2528ccee1469/src/main/java/com/example/sping_portfolio/minilabs/arithmeticTwo/arithWhile.java#L12 
+do-while loops are used when the condition check is conducted after the action. This is usually implemented when the initial condition is not logically viable until the first iteration of the loop must happen
+ex:
+public int x;
+do
+{
+x=5;
+x=x+str.length();
+}
+while (x<=5)
+```
 
 **nested loops**
 Loops inside loops
@@ -104,70 +120,88 @@ Loops inside loops
 "FRQ3":https://github.com/shekark642/slackbots-p2/blob/5d6bd816eb2bf782bbcf4cc05e37cb2a230d8fb3/src/main/java/com/nighthawk/csa/kianfrqs/FRQ3.java#L11
 
 **Creating a Class, describe Naming Conventions**
-You can either use public class main { or private class main { to create a class
-You can also just simply create a new class and say class ___ { and continue like that
-Essentially, you have to include the word “class” and include the class name after that
-"Link":https://github.com/shekark642/slackbots-p2/blob/master/src/main/java/com/nighthawk/csa/kianfrqs/FRQ4.java
+use the keywords public and private to determine the visibility of your java class, and make sure to name your class the same name as the java file. Also, enclose all information confined to the file in overarching square brackets.
+example for a java file named Dogg
+public class Dogg
+{
+}
+ex: https://replit.com/@Cheesybob127/FRQ-4-Rohan#Hackathonone.java:2:1 
+
 
 **Constructor, describe why there is no return**
-decides what values to pass through, what variables to initially create when creating a new object of a class
-No return because it’s purpose is to construct the instance of the object
-Literally any java class we’ve ever written
-Accessor methods, relationship to getter
-Not hard lol
+Constructors are special methods that are called to create objects of a class
+constructors also define the default values received externally for the class, depending on the parameters given 
+https://replit.com/@Cheesybob127/FRQ-4-Rohan#CoinGame1.java:17:1 
+Default constructors are used to initializing an object of the class with no parameters
+The reason constructors do not have a return type is that it is not called directly from your code when you create an object, but rather the memory allocation compiler which allocates memory for the creation of the object
+
 ```
-public class lol {
-		private int number;
-		public int getNumber() {
-			return this.number;
-		}
-}
+
+**Accessor methods, relationship to getter**
+Accessor methods are methods used to retrieve the values of local private variables of a class, they are called getter methods because they “get” these values.
+https://github.com/shekark642/slackbots-p2/blob/2dbe4c040e43650c3c524647508ceb9f584da2d5/src/main/java/com/nighthawk/csa/data/SQL/Game.java#L26 
 ```
 
 **Mutator methods, relationship to setter, describe void return type**
-Mutator methods reset the value of a private variable and gives other classes the ability to modify the value stored in that variable without having direct access.
-"Link":https://github.com/shekark642/slackbots-p2/blob/5d6bd816eb2bf782bbcf4cc05e37cb2a230d8fb3/src/main/java/com/nighthawk/csa/kianfrqs/FRQ4.java#L9
-```
-public class lol {
-		private int number;
-		public void setNumber(int num) {
-			this.number = num;
-		}
-}
+Mutator methods are used for other classes to set different values to local private variables used a class, which they don’t have direct access to. They are called setters. They do not return a value back to the controller class, therefore their void return type
+
+https://github.com/shekark642/slackbots-p2/blob/2dbe4c040e43650c3c524647508ceb9f584da2d5/src/main/java/com/nighthawk/csa/data/SQL/Game.java#L33 
+
 ```
 
 **Static variables, Class variables**
-Static variables belong to a class and not an instance. They refer to the common property of objects and it only gets a value once and continues with that value throughout. Static variables are the same thing as class variables yummy
-"Link":https://github.com/shekark642/slackbots-p2/blob/5d6bd816eb2bf782bbcf4cc05e37cb2a230d8fb3/src/main/java/com/nighthawk/csa/data/DataOps/genericDataModel/Password.java#L10
+Static variables are variables in which one instance of the variable is shared across all instances of a class.
+Used for unchanged variables and constants common to all objects of a class.
+class variables are variables which create a new instance for every object which is instantiated(Opposite of static variables)
+Use for variables individual to each object
+https://github.com/shekark642/slackbots-p2/blob/5d6bd816eb2bf782bbcf4cc05e37cb2a230d8fb3/src/main/java/com/nighthawk/csa/data/DataOps/genericDataModel/Password.java#L10 
+
+```
 
 **Static methods, Class methods**
-This is a method that belongs to a class rather than an instance as well – These are referenced by the class name and can be brought up without creating an object for the class
-"Link":https://github.com/shekark642/slackbots-p2/blob/5d6bd816eb2bf782bbcf4cc05e37cb2a230d8fb3/src/main/java/com/nighthawk/csa/data/DataOps/genericDataModel/Password.java#L52
+Static methods are methods of a class that belongs to the class, not an instance of a class. Therefore, they can be used without creating an instance of a class.
+one example is the main function to run java classes currently,
+Code:
+```
+public class hello
+public static void main(String[] args)
+{
+}
+```
+we do not need to create an instance of the class “hello” to use the method main and run the class.
+```
 
 **this Keyword**
-In constructor, input of the constructor is same as instance variables and need to use this keyword
+this keyword is used to reference a variable to its corresponding current object and to avoid naming conflicts
+Code:
 ```
-this.variable = variable
+for example:
+int height;
+int weight;
+
+public void man(int height, int weight)
+{
+this.height=height;
+this.weight=weight;
+}
 ```
+
 main method, tester methods
-"Link":https://github.com/shekark642/slackbots-p2/blob/5d6bd816eb2bf782bbcf4cc05e37cb2a230d8fb3/src/main/java/com/nighthawk/csa/kianfrqs/Data.java#L19
+a main method is the entry point of execution
+Common syntax is public static void main(String[] args)
+a tester method is used to test the variables manipulated in the method.
+https://github.com/shekark642/slackbots-p2/blob/5d6bd816eb2bf782bbcf4cc05e37cb2a230d8fb3/src/main/java/com/nighthawk/csa/kianfrqs/Data.java#L19 
+
 
 **Inheritance, extends**
-Abstract class with abstract methods
-Can override them in individual subclasses, do different things
-Extends another class, inherits certain properties from the previous class like variables
-"Link":https://github.com/shekark642/slackbots-p2/blob/5d6bd816eb2bf782bbcf4cc05e37cb2a230d8fb3/src/main/java/com/nighthawk/csa/data/DataOps/genericDataModel/Password.java#L7
+a concept used on the object-oriented programming in java where classes share properties, methods, and variables
+the extends keyword extends a class’s properties and functions to another class
+is used in the declaration statement of the class
+https://github.com/jli615/lebroncs/blob/79a260d418e43bad63996e92be8d2528ccee1469/src/main/java/com/example/sping_portfolio/minilabs/arithmeticTwo/arithFor.java#L10 
 
 **Subclass constructor, super Keyword**
-Super to reference something in abstract class
-"Link":https://github.com/shekark642/slackbots-p2/blob/5d6bd816eb2bf782bbcf4cc05e37cb2a230d8fb3/src/main/java/com/nighthawk/csa/data/DataOps/genericDataModel/Password.java#L31
-Overloading a method, same name different parameters
-	Example:
-When we have two different constructors that take different input
- 
-		Class Sumation with:
-			Method addNumbers that takes input int1, int2 and returns usm
-			Method addNumbers that takes input int1, int2, int3 and returns sum
+when you use the super keyword, you refer it in context with the parent abstract class
+https://github.com/shekark642/slackbots-p2/blob/5d6bd816eb2bf782bbcf4cc05e37cb2a230d8fb3/src/main/java/com/nighthawk/csa/data/DataOps/genericDataModel/Password.java#L31 
 
 **Overriding a method, same signature of a method**
 Overriding is a feature that allows a subclass or child class to provide a specific implementation of a method that is already provided by one of its superclasses or parent classes.
@@ -176,10 +210,11 @@ Overriding is a feature that allows a subclass or child class to provide a speci
 			Class Square extends Rectangle with area method that returns side ^ 2
 
 **Abstract Class, Abstract Method**
-Abstract Class: a restricted class that can’t create objects – Uses inheritance instead. 
-Abstract Method: can only be used inside of abstract classes and they don’t have bodies – they are provided by the subclass instead
-The use for abstract classes and methods are for security because they hide some details and only show important detail
-"Link":https://github.com/shekark642/slackbots-p2/blob/master/src/main/java/com/nighthawk/csa/data/DataOps/genericDataModel/Password.java
+abstract classes, more often called parent classes are restricted classes where you cannot make an instance of the class. 
+https://github.com/jli615/lebroncs/blob/79a260d418e43bad63996e92be8d2528ccee1469/src/main/java/com/example/sping_portfolio/minilabs/arithmeticTwo/parentArithmetic.java#L5 
+Abstract methods cannot be called and are usually rewritten by the child class
+https://github.com/jli615/lebroncs/blob/79a260d418e43bad63996e92be8d2528ccee1469/src/main/java/com/example/sping_portfolio/minilabs/arithmeticTwo/parentArithmetic.java#L12 
+
 
 **Object superclass methods: toString(), compare(), clone()**
 These things are at the top of the list and are most important. These super class methods are at the top of the chain and control basically everything. 
@@ -199,7 +234,7 @@ Objects of this type can hold references to any object, but lack many of the adv
 "Web API":https://github.com/shekark642/M222-Slackbotss/blob/main/src/main/java/com/example/sping_portfolio/controllers/WEBAPI/APIcontroller.java
 
 **CRUD**
- CREATE, READ, UPDATE and DELETE
-This is related to the database because CRUD is a way to create a basic, consistent storage 
-CRUD can be used for creating forms or an interface view to collect the data and transport it into the database
-"POJO":https://github.com/shekark642/slackbots-p2/blob/master/src/main/java/com/nighthawk/csa/data/SQL/Games.java
+Stands for Create, Read, Update, and delete representing the four basic processes of a properly configured database
+Requires a POJO Java class connected to a sql repository
+https://github.com/shekark642/slackbots-p2/blob/master/src/main/java/com/nighthawk/csa/data/SQL/Game.java#L33 
+
