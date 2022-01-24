@@ -31,6 +31,7 @@ Class for data types so you can use methods on them (eg. Integer, Double)
 **Concatenation, rules on mixed type Concatenation**
 Putting strings together
 Can add ints into strings 
+used in strings
 Code
 ```
 int choice = 1;
@@ -57,7 +58,7 @@ x > 3 && x > 7 → false
 **Truth Tables**
 Or vs and truth tables
 You are basically creating a column/table and giving a possible combination for each piece in the table. You are essentially testing out the combinations for each combinations
-!http://ntci.on.ca/compsci/java/ch3/106.JPG(Truth Table)!
+!https://www.google.com/url?sa=i&url=http%3A%2F%2Fbcs.whfreeman.com%2Fwebpub%2Fmathematics%2Fgersting7e%2Fchapter%25201%2Fsection1-1%2FTruth_Tables.htm&psig=AOvVaw2Mkp-oJ1oKyhM4a_bKiN0Z&ust=1643124019520000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCMj5zZT2yvUCFQAAAAAdAAAAABAD(Truth Table)!
 
 **De Morgan's Law**
 If not (a and b) → We know that it is either not a OR not b
