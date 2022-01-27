@@ -226,6 +226,15 @@ https://github.com/jli615/lebroncs/blob/79a260d418e43bad63996e92be8d2528ccee1469
 These things are at the top of the list and are most important. tostring makes the object into a string, compare creates a positive or negative value based on two objects, clone makes a new object 
 "Link":https://github.com/shekark642/slackbots-p2/blob/5d6bd816eb2bf782bbcf4cc05e37cb2a230d8fb3/src/main/java/com/nighthawk/csa/kianfrqs/Data.java#L65
 
+```
+
+        int a = 10;
+        int b = 20;
+ 
+        System.out.println(Object.compare(a, b));
+
+```
+
 **Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();**
 An object is late bound when it is assigned to a variable declared to be of type Object. 
 Objects of this type can hold references to any object, but lack many of the advantages of early-bound objects.
