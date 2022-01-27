@@ -211,10 +211,10 @@ https://github.com/shekark642/slackbots-p2/blob/5d6bd816eb2bf782bbcf4cc05e37cb2a
 Overriding is a feature that allows a subclass or child class to provide a specific implementation of a method that is already provided by one of its superclasses or parent classes.
 		Example:
 ```
-			Class Rectangle with area method that returns length * width
-			Class Square extends Rectangle with area method that returns side ^ 2
+			Class Animals with method "sound" that prints a line 3 times
+			Child classes dog and cat with same method "sound"
+			object of the child classes print out different print lines
 ```
-
 
 **Abstract Class, Abstract Method**
 abstract classes, more often called parent classes are restricted classes where you cannot make an instance of the class. 
