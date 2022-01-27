@@ -93,6 +93,9 @@ In this instance, a for loop should be applied since we require the index of the
 The enhanced for loop is simply an easier way of iterating through elements of a collection
 used when the index is irrelevant
 ex: 
+
+```
+
 for (int x : Array) {
     Action
 }
