@@ -210,8 +210,11 @@ https://github.com/shekark642/slackbots-p2/blob/5d6bd816eb2bf782bbcf4cc05e37cb2a
 **Overriding a method, same signature of a method**
 Overriding is a feature that allows a subclass or child class to provide a specific implementation of a method that is already provided by one of its superclasses or parent classes.
 		Example:
+```
 			Class Rectangle with area method that returns length * width
 			Class Square extends Rectangle with area method that returns side ^ 2
+```
+
 
 **Abstract Class, Abstract Method**
 abstract classes, more often called parent classes are restricted classes where you cannot make an instance of the class. 
