@@ -190,7 +190,7 @@ this.weight=weight;
 }
 ```
 
-main method, tester methods
+**main method, tester methods**
 a main method is the entry point of execution
 Common syntax is public static void main(String[] args)
 a tester method is used to test the variables manipulated in the method.
@@ -221,7 +221,6 @@ abstract classes, more often called parent classes are restricted classes where 
 https://github.com/jli615/lebroncs/blob/79a260d418e43bad63996e92be8d2528ccee1469/src/main/java/com/example/sping_portfolio/minilabs/arithmeticTwo/parentArithmetic.java#L5 
 Abstract methods cannot be called and are usually rewritten by the child class
 https://github.com/jli615/lebroncs/blob/79a260d418e43bad63996e92be8d2528ccee1469/src/main/java/com/example/sping_portfolio/minilabs/arithmeticTwo/parentArithmetic.java#L12 
-
 
 **Object superclass methods: toString(), compare(), clone()**
 These things are at the top of the list and are most important. tostring makes the object into a string, compare creates a positive or negative value based on two objects, clone makes a new object 
