@@ -1,14 +1,14 @@
-**FRQ2
-FRQ 2 was primarily focused on inserting strings and updating a sequence. It was pretty simple and was a very good introduction into writing Java. It helped me understand the basic syntax of java and how it's structured.
+***FRQ2***
+In frq2, I focused on strings and using the rand method. It was pretty simple once I understood the basics of imports
 
 ***FRQ3***
-FRQ 3 introduced more logic with if statements. It was still pretty simple and I was able to learn a lot more about syntax while trying to figure out how to write the if statements and incorporate them into the code.
+in frq2, I used a lot of if statements. It helped me understand the logic behind logic paths
 
-**FRQ4**
-FRQ 4 was much more complicated and described a coin game. It forced me to use a lot of logic and was pretty hard to think through, but once I figured out the logic behind the game I was able to code it pretty easily because of my experience from the previous FRQs.
+***FRQ4***
+for FRQ4, I did not really understand it and I had to ask my pair rohan to help me out with it. I didn't understand how to do it, so we worked on it together. Majority of the code he walked me through though.
 
-**FRQ5**
-FRQ 5 was pretty confusing as well, the first part was just simple syntax but then the second part was the more complicated part. I wrote the code in a pretty roundabout way and it looks pretty messy but it does print things. The second part was a password generator, which I rewrote later when we did the extending generics activity in class. 
+***FRQ5***
+FRQ 5 was good practice for me since I had to use the + sign to concatonate strings and use multiple strings in one addition. It was good practice for me and was one of my favorites
 
-**FRQ6**
-FRQ 6 was probably my favorite FRQ to figure out how to do. In the first part, it presented a unique task for me to complete which actually was pretty confusing for me even though it was a very short piece of code. The second part was pretty fun for me because it provided a pretty complex problem that I was able to actually incorporate into my frontend. I also got to use a lot of new things that I hadn't used before, like decimal formatting.
+***FRQ2***
+FRQ 6 was pretty hard. I only completed one part of it, it was good at using certain objects to print out certain parts of an arraylist
