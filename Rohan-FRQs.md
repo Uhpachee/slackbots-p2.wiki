@@ -3,13 +3,13 @@
 FRQ2
 
 
-This frq taught me how to concatenate and insert elements into a string as well as how to use a mutator method.
+This frq taught me how to concatenate and insert elements into a string as well as how to use a mutator method. Additionally, this frq was pretty easy because it focused on using set Strings, and using customs strings was much harder.
 
 ***
 FRQ3
 
 
-FRQ 3 taught me how to use else if loops to combine several different conditions.
+FRQ 3 taught me how to use else if loops to combine several different conditions. This is one of the first times I used nested loops so having experience combining different ways of iterations was cool and important to learn for the future.
 
 ***
 FRQ4
