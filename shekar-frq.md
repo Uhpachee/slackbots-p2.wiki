@@ -1,4 +1,4 @@
-**FRQ2**
+**FRQ2
 FRQ 2 was primarily focused on inserting strings and updating a sequence. It was pretty simple and was a very good introduction into writing Java. It helped me understand the basic syntax of java and how it's structured.
 
 ***FRQ3***
