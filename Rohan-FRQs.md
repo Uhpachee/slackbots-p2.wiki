@@ -3,7 +3,7 @@
 FRQ2
 
 
-This frq taught me how to concatenate and insert elements into a string as well as how to use a mutator method. Additionally, this frq was pretty easy because it focused on using set Strings, and using customs strings was much harder.
+This frq taught me how to concatenate and insert elements into a string as well as how to use a mutator method. Additionally, this frq was pretty easy because it focused on using set Strings, and using customs strings was much harder. The LightSequence class had to be called in different instances.
 
 ***
 FRQ3
