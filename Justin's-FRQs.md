@@ -4,11 +4,16 @@ All of Justin's FRQ's are on Replit: [FRQs](https://replit.com/@JustinLi38/AllFR
 - Individual FRQs and commit history can be found by accessing specific FRQ pages on Replit: [Profile with FRQs](https://replit.com/@JustinLi38)
 
 **FRQ 2 (Lightshow)**
+
 _Summary_: This FRQ was very focused around introducing us to classes and basic principles surrounding object oriented programming. I learned how to write classes and create methods and variables for each class, and eventually initialize objects that utilize the methods that we write. 
+
 _Insight_: Although it was more basic, it provided a really good foundation and building of skills to prepare me to write classes and methods for each of my future FRQs.
 
+
 **FRQ 3 (Dinner Party)**
+
 _Summary_: This FRQ was an introduction into the logical operations of java, such as branching and conditionals. I learned how to utilize booleans, if-else statements, and comparisons in my code. In the FRQ, if else statements allowed me to cover many different cases and scenarios based on certain factors, and booleans assisted with the process as a determinant of which scenario the code would follow. 
+
 _Insight_: I felt like this unit was really easy to understand it. Whereas the different syntax and rules of java may be a bit difficult to pick up, the logic was pretty easy to pick up and learn. As a sidenote, I learned how to write methods that would be called in other methods to achieve my purpose. For example, I simplified my solution to Part C by writing a method called PartCOrder and using the output of that method in my actual Part C solution.
 
 
