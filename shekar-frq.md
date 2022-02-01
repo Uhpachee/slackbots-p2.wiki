@@ -10,5 +10,5 @@ for FRQ4, I did not really understand it and I had to ask my pair rohan to help 
 ***FRQ5***
 FRQ 5 was good practice for me since I had to use the + sign to concatonate strings and use multiple strings in one addition. It was good practice for me and was one of my favorites
 
-***FRQ2***
+***FRQ6***
 FRQ 6 was pretty hard. I only completed one part of it, it was good at using certain objects to print out certain parts of an arraylist
