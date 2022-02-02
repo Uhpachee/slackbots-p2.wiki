@@ -18,13 +18,49 @@ _Insight_: I felt like this unit was really easy to understand it. Whereas the d
 
 
 **FRQ 4 (Longest Streak, Coin Game)**
+
 _Summary_: This FRQ was a an introduction into iteration and loops. I learned how to utilize while and for loops, how to traverse through strings, and how use these concepts to develop algorithms for more complex purposes. This unit really emphasizes preciseness - I needed to make sure that the loops ran the exact right amount of times I wanted them to run, without missing an iteration or having one extra. The CoinGame FRQ was definitely a big step up for me in terms of challenge and difficulty, but I was able to tackle it through logic.
+
 _Insight_: Something very new to me was having nested loops - loops inside loops, that ran depending on if conditions from the earlier loops were met. An interesting insight to me throughout the process was that all the different loops used similar logic, and that I could achieve the same purpose with different loops - for example, you could use for, if-else, and while loops to iterate through the characters of a string. 
 
+
 **FRQ 5 (Invitation, Password Generator)**
+
 _Summary_: This FRQ was an deeper exploration into object oriented principles and the important aspects of classes and methods. I learned to write constructors for classes and how to initialize objects of a class the way I wanted, and I learned how to write classes according to the parameters and outputs that I wanted from the class. Encapsulation was another new concept - I began to understand access and scope within a class, including declaring variables within a class as private, and as a result I learned about accessor and mutator methods - getter and setter methods that would allow me to access and change private variables within a class. Finally, I also learned about the toString method and how I could change the string representation of an object within a class.
+
 _Insight_: Overall, this FRQ probably allowed me to advance my java skills the most, by allowing me to learn the foundational concepts of classes. Learning these important rules and really helped me effectively build classes and understand what was going on in future FRQs. I apply these concepts, such as encapsulation, constructors, getters and setters, and the toString method to every class I write in java now.
 
+
 **FRQ 6 (Payroll, Word List)**
+
 _Summary_: This FRQ was an introduction to a new concept - data structures. I had previously learned about lists and how to store information in them, and I felt like arrays were somewhat similar in theory but with different properties. I learned how to initialize arrays, set what data type they would store, how to access elements in the arrays, and how to traverse them using loops and build algorithms with those methods. 
+
 _Insight_: This unit was not as conceptually deep as some of the other units - instead, it explored a specific field and allowed me to gain in depth understanding and experience with it.
+
+
+**FRQ 7 (User Name)**
+
+_Summary_: This FRQ was an extension of the last unit as a further exploration of data structures. In this unit, we learned about ArrayLists and their various attributes: they don't have a fixed size, we can remove and add objects easily, and their versatility. By using ArrayLists, it might be easier to solve problems that might be more difficult for arrays and lists, which are less versatile. In the FRQ, I was able to create an ArrayList of possible usernames that I could easily add to and remove from, which demonstrated how versatile it was. We also touched on different types of data structures within the Java Collections Framework, including sets, lists (which we talked about earlier), deques, maps, etc.
+
+_Insight_: Similar to the last FRQ, this unit was not as conceptually deep as other previous once in its exploration of java theory and foundations. Instead it explored the specific idea of ArrayLists and went more in depth into how we could implement them.
+
+
+**FRQ 8 ()**
+
+_Summary_:
+
+_Insight_:
+
+
+**FRQ 9 ()**
+
+_Summary_:
+
+_Insight_:
+
+
+**FRQ 10 ()**
+
+_Summary_:
+
+_Insight_:
