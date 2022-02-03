@@ -45,16 +45,16 @@ _Summary_: This FRQ was an extension of the last unit as a further exploration o
 _Insight_: Similar to the last FRQ, this unit was not as conceptually deep as other previous once in its exploration of java theory and foundations. Instead it explored the specific idea of ArrayLists and went more in depth into how we could implement them.
 
 
-**FRQ 8 ()**
+**FRQ 8 (Experimental Farm)**
 
-_Summary_:
+_Summary_: This FRQ was an extension of the past two units as a further exploration of data structures. In this unity, we learned about 2D Arrays and their various attributes. 2D arrays are very similar to regular arrays, but with 2 dimensions. I think another concept was to think of these arrays as nested arrays within arrays. To traverse them, you use two indexes, the row and the column, in order to pinpoint a specific element in the array. In the FRQ, I was able to create 2D array with a unique datatype in order to store data, and I was able to access the elements in the array and use methods and variables from those 2D array elements.
 
-_Insight_:
+_Insight_: Similar to the last FRQ, this unit was an introduction to a new data structure that introduced new topics to me, and not really any foundation java topics. 
 
 
-**FRQ 9 ()**
+**FRQ 9 (Animal + Subclasses)**
 
-_Summary_:
+_Summary_: This FRQ was a deeper exploration into Object Oriented Programming and the various concept surrounding it. In this Unit, we looked at inheritance and polymorphism - inheritance is when you can make child classes of parent classes that inherit the properties of the parent class, and polymorphism is when you allow an object 
 
 _Insight_:
 
