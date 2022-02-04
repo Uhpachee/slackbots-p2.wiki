@@ -54,13 +54,13 @@ _Insight_: Similar to the last FRQ, this unit was an introduction to a new data 
 
 **FRQ 9 (Animal + Subclasses)**
 
-_Summary_: This FRQ was a deeper exploration into Object Oriented Programming and the various concept surrounding it. In this Unit, we looked at inheritance and polymorphism - inheritance is when you can make child classes of parent classes that inherit the properties of the parent class, and polymorphism is when you allow an object 
+_Summary_: This FRQ was a deeper exploration into Object Oriented Programming and the various concept surrounding it. In this Unit, we looked at inheritance and polymorphism - inheritance is when you can make child classes of parent classes that inherit the properties of the parent class, and polymorphism is when you allow an object to be called by the parent and child class. In the FRQ, I explored how I could create an overall parent class, then create a lot of different child classes from the class, and even a chain of child classes - and how all of them inherited properties. It was also interesting to override properties and methods.
 
-_Insight_:
+_Insight_: This FRQ really helped me understand the important properties of Object Oriented Programming, such as inheritance and polymorphism. I think that this unit provided a lot of useful concepts that will come into use as I progress as a programmer. Inheritance allows me to make small tweaks and changes to certain classes I want to make, without completely starting from scratch and writing the whole class over.
 
 
-**FRQ 10 ()**
+**FRQ 10 (Number System)**
 
-_Summary_:
+_Summary_: This FRQ was an introduction to a new topic in computer science: recursion. Recursion was actually an extension of our earlier unit on loops and iteration, since recursion is implemented with loops in a way that has very similar logic. In the FRQ, I wrote a method in order to find the greatest common factor of a number, by repeating a certain block of code over and over again until a condition is met and an output is returned.
 
-_Insight_:
+_Insight_: This FRQ was an interesting continuation of my earlier unit on loops. It was interesting to see how recursion did something very similar to loops, but just in a different way.
