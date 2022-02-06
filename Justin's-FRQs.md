@@ -2,6 +2,15 @@ All of Justin's FRQ's are on Replit: [FRQs](https://replit.com/@JustinLi38/AllFR
 - FRQs are all running under one page
 - FRQs 3 and 6 have input, all FRQs have output
 - Individual FRQs and commit history can be found by accessing specific FRQ pages on Replit: [Profile with FRQs](https://replit.com/@JustinLi38)
+- [FRQ 2](https://replit.com/@JustinLi38/FRQ-2)
+- [FRQ 3](https://replit.com/@JustinLi38/FRQ-3)
+- [FRQ 4](https://replit.com/@JustinLi38/FRQ-4b)
+- [FRQ 5](https://replit.com/@JustinLi38/FRQ-5)
+- [FRQ 6](https://replit.com/@JustinLi38/FRQ-6)
+- [FRQ 7](https://replit.com/@JustinLi38/FRQ-7)
+- [FRQ 8](https://replit.com/@JustinLi38/FRQ-8)
+- [FRQ 9](https://replit.com/@JustinLi38/FRQ-9)
+- [FRQ 10](https://replit.com/@JustinLi38/FRQ-10)
 
 **FRQ 2 (Lightshow)**
 
