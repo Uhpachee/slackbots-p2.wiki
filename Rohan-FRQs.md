@@ -61,6 +61,12 @@ Summary: FRQ9 is about class inheritance and using the super keyword to connect 
 
 Insight: Learning about inheritance and utilizing encapsulation to create efficient code which doesn't have unnecessary overlaps is necessary for utilizing the benefits of java's unique object-oriented identity while coding.
 
+FRQ10(Greatest Common factor)[Link](https://replit.com/@Cheesybob127/FRQ-4-Rohan#NumberSystem.java)
+
+Summary: FRQ10 is about recursion. I once again used the idea of an enhanced for loop because I didn't need to keep track of the index while iterating through the loops. FRQ6 part 2 was a combination of all the previous units with the required knowledge in loops and classes. It was a fun challenge for me.
+
+Insight: Learning how to find multiple ways to iterate through something or repeat a task is important in Java for finding ways to make your code efficient.
+
 
 
 
