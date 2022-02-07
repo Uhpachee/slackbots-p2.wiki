@@ -40,5 +40,12 @@ Summary: FRQ6 part 1 is about iterating through a ArrayList of strings and findi
 
 Insight: The sixth unit focuses on using arraylist and manipulating arraylists. The FRQ was important for understanding how to iterate through the arraylist. Since this is only one data structure, I hope to learn future ways of storing data in java like Hashmaps or LinkedLists.
 
+***
+FRQ7 (Username)(Link: https://replit.com/@Cheesybob127/FRQ-4-Rohan#Username.java)
+
+Summary: FRQ 7 is about iterating through Arraylists and using Arraylists. The cool thing about this FRQ is I learned and used methods already defined by an Arraylist class in Java such as contains. Even though I originally planned to iterate through the Arraylist with an enhanced for loop, using the contains(String) method from the Arraylist class helped me find duplicate usernames without the hassle.
+
+Insight: Array lists are another form of storing data, used primarily because it is a dynamic array where the size can be changed on the whim. Learning about arraylists puts another data storing system in my arsenal when coding, like LinkedLists and Arrays.
+
 
  
