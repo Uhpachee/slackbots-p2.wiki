@@ -47,5 +47,21 @@ Summary: FRQ 7 is about iterating through Arraylists and using Arraylists. The c
 
 Insight: Array lists are another form of storing data, used primarily because it is a dynamic array where the size can be changed on the whim. Learning about arraylists puts another data storing system in my arsenal when coding, like LinkedLists and Arrays.
 
+***
+FRQ8 (Experimental Farm)[Link](https://replit.com/@Cheesybob127/FRQ-4-Rohan#ExperimentalFarm.java)
+
+Summary: FRQ8 focused on using double arrays, especially double arrays with objects. In the case of the FRQ, a string crop and integer amount both are combined in the Plot object, with a Plot double array. This was a really cool FRQ for me because I had previously worked with a double array in Trimester 1 with the Ascii pixel summarization project, where I had to iterate through a double pixel array. Using techniques I had previously used and understood what I was technically doing is important in computer science.
+
+Insight: Double arrays are used for plotting rows and columns for data. It is important when simulating a 3D environment and having familiarity in double arrays for gaming and gaming setups.
+
+***
+FRQ9 (Books)[Link](https://replit.com/@Cheesybob127/FRQ-4-Rohan#Book.java)
+
+Summary: FRQ9 is about class inheritance and using the super keyword to connect variables from the child class to the parent class. I learned how to create child class objects, and overwrite functions in the parent class with the child class. The toString() method is especially nice to overwrite because it can print out both the parent class variables as well as local variables in the child class. 
+
+Insight: Learning about inheritance and utilizing encapsulation to create efficient code which doesn't have unnecessary overlaps is necessary for utilizing the benefits of java's unique object-oriented identity while coding.
+
+
+
 
  
