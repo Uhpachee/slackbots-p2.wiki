@@ -1,7 +1,7 @@
 All of Rohan's FRQ's are on Replit: [FRQs](https://replit.com/@Cheesybob127/FRQ-4-Rohan#CoinGame1.java)
 
 ***
-FRQ2(Lightshow)
+FRQ2(Lightshow)[Link](https://replit.com/@Cheesybob127/FRQ-4-Rohan#LightSequence.java)
 
 
 Summary: This frq taught me how to concatenate and insert elements into a string as well as how to use a mutator method. Additionally, this frq was pretty easy because it focused on using set Strings, and using customs strings was much harder. The LightSequence class had to be called in different instances.
@@ -9,7 +9,7 @@ Summary: This frq taught me how to concatenate and insert elements into a string
 Insight: This unit was pretty basic in the sense that it focused on concatenation, but concatenation is universally used in java so I realized reviewing this material is important.
 
 ***
-FRQ3(Dinner Party)
+FRQ3(Dinner Party)[Link](https://replit.com/@Cheesybob127/FRQ-4-Rohan#FRQ3.java)
 
 
 Summary: FRQ 3 taught me how to use else if loops to combine several different conditions. This is one of the first times I used nested loops so having experience combining different ways of iterations was cool and important to learn for the future. 
@@ -17,7 +17,7 @@ Summary: FRQ 3 taught me how to use else if loops to combine several different c
 Insight: The third unit focused on if statements and conditions, which is easy to interpret for me but hard to implement. If statements I find in my code are especially useful when actions or methods only should be applied under certain conditions or attributes. Recently I learned how comparing primitive types in java(ex: int, double) is different than comparing java objects(Integer or String).
 
 ***
-FRQ4 (Longest Streak, Coin Game)
+FRQ4 (Longest Streak, Coin Game)[Link](https://replit.com/@Cheesybob127/FRQ-4-Rohan#Hackathonone.java)  [Link](https://replit.com/@Cheesybob127/FRQ-4-Rohan#CoinGame1.java)
 
 
 Summary: FRQ 4 is about finding the longest value of the same characters one by one next to each other. This taught me how the first index of a string is zero, not one that originally made my for loop not work. The Coin Game frq was really complex and took the most time. The hardest part of the frq was integrating each individual randomized player action with the main method that runs the overall game.
@@ -25,7 +25,7 @@ Summary: FRQ 4 is about finding the longest value of the same characters one by 
 Insight: The fourth unit focused on iteration with for loops, while loops, and recursive functions. Even after reviewing this information several times, I still have errors where the loop condition is out of bounds now, meaning continuously reviewing loops is important.
 
 ***
-FRQ5 (Invitation, Password Generator)
+FRQ5 (Invitation, Password Generator)[Link](https://replit.com/@Cheesybob127/FRQ-4-Rohan#Invitation.java) [Link](https://replit.com/@Cheesybob127/FRQ-4-Rohan#Password.java)
 
 
 Summary: FRQ 5 part 1 was pretty basic, focusing on using a class and defining their methods. What I learned is how to overwrite the twoString method to print out all the attributes of an object of a class. The FRQ focused on creating a password generator. This frq taught me how to use enhanced for loops to iterate through a string and input character values into an Arraylist.
@@ -33,7 +33,7 @@ Summary: FRQ 5 part 1 was pretty basic, focusing on using a class and defining t
 Insight: The fifth unit focuses on object-oriented java classes, creating constructors, creating mutator methods, and creating getter methods. I think this is basically the fundamentals of java so having good knowledge of these subjects is important.
 
 ***
-FRQ6 (Word List)
+FRQ6 (Word List)[Link](https://replit.com/@Cheesybob127/FRQ-4-Rohan#frq6.java)
 
 
 Summary: FRQ6 part 1 is about iterating through a ArrayList of strings and finding indexes that fit the condition. I once again used the idea of an enhanced for loop because I didn't need to keep track of the index while iterating through the loops. FRQ6 part 2 was a combination of all the previous units with the required knowledge in loops and classes. It was a fun challenge for me.
