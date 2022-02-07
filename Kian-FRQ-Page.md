@@ -12,3 +12,15 @@ FRQ 5 was pretty confusing as well, the first part was just simple syntax but th
 
 **FRQ6**
 FRQ 6 was probably my favorite FRQ to figure out how to do. In the first part, it presented a unique task for me to complete which actually was pretty confusing for me even though it was a very short piece of code. The second part was pretty fun for me because it provided a pretty complex problem that I was able to actually incorporate into my frontend. I also got to use a lot of new things that I hadn't used before, like decimal formatting.
+
+**FRQ7**
+FRQ 7 was one of the harder ones I had to work on. A lot of the interesting concepts.
+
+**FRQ8**
+FRQ 8 was pretty interesting and posed a pretty challenging problem because I wasn't exactly how to navigate 2d arrays. I asked some of my peers for help and was able to learn how to do it. The iteration was pretty simple for me so the only thing that really confused me was navigtaing the 2d arrays.
+
+**FRQ9**
+FRQ 9 was very simple and pretty much just focused on super. I realized super basically just inherits things from the parent class and I was able to complete it pretty easily.
+
+**FRQ10**
+FRQ 9 was more complicated
