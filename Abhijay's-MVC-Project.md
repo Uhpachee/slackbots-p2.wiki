@@ -18,5 +18,7 @@ Control: This will be the Controller that connects the backend Model to the fron
 
 **Phases**
 Phase 1 - Set up all the backend and finish the algorithms and make the game actually working. 
+
 Phase 2 - Start working the controllers and MVC to try and get the game onto the website with working frontend
+
 Phase 3 - Finish up with final touches and make the CSS look delicious
