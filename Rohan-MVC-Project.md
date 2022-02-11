@@ -1,5 +1,6 @@
 Design Section:
-'''
+
+
 **Adding search function and categorizing function on the database.**
 
 Creating a new game that emulates Pac-man.
