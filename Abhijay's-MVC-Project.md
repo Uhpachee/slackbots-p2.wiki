@@ -15,3 +15,8 @@ View: This will be the HTML code that creates the website on the front end. Firs
 Control: This will be the Controller that connects the backend Model to the frontend View. This is where the getters and setters take place and function. It will allow me to take in the user input for rock, paper, or scissor and send it through the backend. Then, it will go through the win condition and send the output back to the frontend, where the website will tell you if you won or not.
 
 **How idea fits into project**: Our project is coolermathgames. It's purpose is to show some games on a leaderboard and give some ideas about that. Also, it is a game hub where people can quickly play some short and fun games online. This game fits into as a single player game, just like what our website is supposed to be about. 
+
+**Phases**
+Phase 1 - Set up all the backend and finish the algorithms and make the game actually working. 
+Phase 2 - Start working the controllers and MVC to try and get the game onto the website with working frontend
+Phase 3 - Finish up with final touches and make the CSS look delicious
