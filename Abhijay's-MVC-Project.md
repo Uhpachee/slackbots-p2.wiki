@@ -17,6 +17,7 @@ Control: This will be the Controller that connects the backend Model to the fron
 **How idea fits into project**: Our project is coolermathgames. It's purpose is to show some games on a leaderboard and give some ideas about that. Also, it is a game hub where people can quickly play some short and fun games online. This game fits into as a single player game, just like what our website is supposed to be about. 
 
 **Phases**
+
 Phase 1 - Set up all the backend and finish the algorithms and make the game actually working. 
 
 Phase 2 - Start working the controllers and MVC to try and get the game onto the website with working frontend
