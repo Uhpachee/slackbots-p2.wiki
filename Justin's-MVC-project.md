@@ -5,7 +5,9 @@ For my MVC project, I will be implementing the Coin Game as an interactive game 
 At the beginning of each round, the user inputs how many coins they want to bet on the current round - 1, 2, or 3. Coins are then awarded to each player according to the following rules.
 
 Same rule: If both players spend the same number of coins, player 2 gains 1 coin.
+
 Off-by-one rule: If the players do not spend the same number of coins and the positive difference between the number of coins spent by the two players is 1, player 2 is awarded 1 coin.
+
 Off-by-two rule: If the players do not spend the same number of coins and the positive difference between the number of coins spent by the two players is 2, player 1 is awarded 2 coins.
 
 
