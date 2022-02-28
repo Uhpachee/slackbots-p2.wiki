@@ -1,5 +1,7 @@
 For my MVC project, I am going to be creating a rock, paper, scissors game (to start) as an interactive game with points. I definitely will be adding more games on top of that to practice my java skills and MVC skills.
 
+![Image](https://miro.medium.com/max/800/1*8du96SQUQ0NlWmWvVu20Zw.png)
+
 **Design**: The rock, paper, scissors game will be a 1 player game which follows the same rule as the regular game. They will be playing against a CPU. The entire game is based off a random generator while the player gets to choose which option they would like to use. 
 
 At the beginning of the round, the user types in "rock", "paper", or "scissors." The CPU will go through the random number generator and select one of the 3 options.
